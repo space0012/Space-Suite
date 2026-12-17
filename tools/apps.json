@@ -1,0 +1,17 @@
+{
+  "_about": "The Ink apps Space Suite carries. key = the app's suite_app_key (same keys as Spotter INK's changelog). The mirror copies each repo's newest published release here, checks its package, and lists it in versions.json.",
+  "apps": [
+    {"key": "spotter-ink",   "name": "Spotter INK",   "repo": "space0012/spotter-ink",    "package": "com.spaceink.spotterink"},
+    {"key": "test-check",    "name": "Test Check",    "repo": "space0012/test-check-ink", "package": "com.jay.testcheck"},
+    {"key": "feedback-ink",  "name": "Feedback INK",  "repo": "space0012/Feedback-Ink",   "package": "com.spaceink.feedbackink"},
+    {"key": "daily-ink",     "name": "Daily Ink",     "repo": "space0012/Daily-ink",      "package": "com.spaceink.dailyink"},
+    {"key": "secretary-ink", "name": "Secretary Ink", "repo": "space0012/secretary-ink",  "package": "com.spaceink.secretary"},
+    {"key": "amtgard-ink",   "name": "Amtgard Ink",   "repo": "space0012/Amtgard-ink",    "package": "com.space0012.amtgardink"},
+    {"key": "budget-ink",    "name": "Budget Ink",    "repo": "space0012/budget-ink",     "package": "com.spaceink.budgetink"},
+    {"key": "chores-ink",    "name": "Chores Ink",    "repo": "space0012/Chores-Ink",     "package": "com.spaceink.choresink"},
+    {"key": "layout-ink",    "name": "Layout INK",    "repo": "space0012/layout-ink",     "package": "com.spaceink.layoutink"},
+    {"key": "alarm-ink",     "name": "Alarm Ink",     "repo": "space0012/alarm-ink",      "package": "com.spaceink.alarmink"},
+    {"key": "shopping-ink",  "name": "Shopping Ink",  "repo": "space0012/Shopping-Ink",   "package": "com.spaceink.shoppingink"},
+    {"key": "space-bg-ink",  "name": "Space Bg INK",  "repo": "space0012/space-bg-ink",   "package": "com.example.rotatingwallpaperservice"}
+  ]
+}
