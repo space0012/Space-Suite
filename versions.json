@@ -1,0 +1,125 @@
+{
+  "about": "Ink Suite apps: newest version of each, read by the apps' updaters and Spotter INK's Suite tab.",
+  "apps": {
+    "alarm-ink": {
+      "name": "Alarm Ink",
+      "package": "com.spaceink.alarmink",
+      "version": "0.2.1",
+      "versionCode": 4,
+      "size": 6959362,
+      "sha256": "eaa037f7e3d34e8fc04d864ff49aed2e8c6e661fa619e395729d3cc1e38ec2db",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/alarm-ink-v0.2.1/AlarmInk-v0.2.1.apk",
+      "notes": "Alarm Ink v0.2.1. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Updates by itself: Alarm Ink checks the public Space Suite list when you open it and about twice a day, downloads a newer version in the background and offers to install it. Nothing to set up, so anyone you send it to stays up to date too.\n- Settings > Updates shows the version on this phone, Check now, Allow installs, and a switch to turn the checks off.\n- Each download is checked against the list (size and fingerprint) and must be Alarm Ink, newer, and signed with the same key before it's kept."
+    },
+    "amtgard-ink": {
+      "name": "Amtgard Ink",
+      "package": "com.space0012.amtgardink",
+      "version": "1.3.2",
+      "versionCode": 7,
+      "size": 7158775,
+      "sha256": "9da60e2725c40769fd1b03559bbdd68fa0e7af63af483beda9527fdfd9e7d1fd",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/amtgard-ink-v1.3.2/AmtgardInk-v1.3.2.apk",
+      "notes": "Amtgard Ink v1.3.2. Download the .apk on the phone and tap it to install."
+    },
+    "budget-ink": {
+      "name": "Budget Ink",
+      "package": "com.spaceink.budgetink",
+      "version": "0.3.1",
+      "versionCode": 5,
+      "size": 51211626,
+      "sha256": "fe358d74f67e1a5cff82bcfc0b969a6b776892bc7910f911d146c90e85e8d67d",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/budget-ink-v0.3.1/BudgetInk-v0.3.1.apk",
+      "notes": "Budget Ink v0.3.1. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Updates by itself: Budget Ink checks the public Space Suite list when you open it and about twice a day, downloads a newer version in the background and offers to install it. Nothing to set up, so anyone you send it to stays up to date too.\n- Settings > Updates shows the version on this phone, Check now, Allow installs, and a switch to turn the checks off.\n- Each download is checked against the list (size and fingerprint) and must be Budget Ink, newer, and signed with the same key before it's kept."
+    },
+    "chores-ink": {
+      "name": "Chores Ink",
+      "package": "com.spaceink.choresink",
+      "version": "0.2.4",
+      "versionCode": 7,
+      "size": 15881724,
+      "sha256": "633b282a2ac047278ed126d80a69921fef39ac71aa4c4e86012b43dbe3908d12",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/chores-ink-v0.2.4/ChoresInk-v0.2.4.apk",
+      "notes": "Chores Ink v0.2.4.\n\n- Updates need no setup now. Chores Ink checks the public Space Suite list, downloads a newer version in the background and offers to install it, so anyone you send it to stays up to date too.\n- The GitHub token field is gone from Settings > Updates, and any token saved earlier is forgotten.\n- Each download is checked against the list (size and fingerprint) and must be Chores Ink, newer, and signed with the same key before it's kept."
+    },
+    "daily-ink": {
+      "name": "Daily Ink",
+      "package": "com.spaceink.dailyink",
+      "version": "1.8.1",
+      "versionCode": 14,
+      "size": 10890870,
+      "sha256": "8e5ceee7736a88f1b67862450c073cbe1924c1d0cba7149cdca2b901d8082df0",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/daily-ink-v1.8.1/DailyInk-v1.8.1.apk",
+      "notes": ""
+    },
+    "feedback-ink": {
+      "name": "Feedback INK",
+      "package": "com.spaceink.feedbackink",
+      "version": "1.1.1",
+      "versionCode": 5,
+      "size": 78367,
+      "sha256": "b54822305ac7593853b461ca2e6285d88da21d1df1ae3bf3450e599c0d9b6086",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/feedback-ink-v1.1.1/FeedbackINK-v1.1.1.apk",
+      "notes": "Feedback INK v1.1.1. Download the .apk on the phone and tap it to install."
+    },
+    "layout-ink": {
+      "name": "Layout INK",
+      "package": "com.spaceink.layoutink",
+      "version": "1.9.1",
+      "versionCode": 1009001,
+      "size": 64865280,
+      "sha256": "ee2c3d5f9912c2277e2c7fcb874f3f243c7b676f5a8eec107ad44fab41b6f848",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/layout-ink-v1.9.1/LayoutINK-v1.9.1.apk",
+      "notes": "Debug build of a29a3cf from feature/time-switching. Download the .apk on the phone and tap it to install."
+    },
+    "secretary-ink": {
+      "name": "Secretary Ink",
+      "package": "com.spaceink.secretary",
+      "version": "2.1.2",
+      "versionCode": 20102,
+      "size": 18842917,
+      "sha256": "fca180644688c488c66b5e717430de6315502fe160b229ce3fe89652612e7a31",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/secretary-ink-v2.1.2/SecretaryInk-v2.1.2.apk",
+      "notes": "Secretary Ink v2.1.2 (2e5f329555bca2750db97f14ff4ac82414f8e89d).\nDownload the APK below and open it on your phone to install. It installs over earlier versions."
+    },
+    "shopping-ink": {
+      "name": "Shopping Ink",
+      "package": "com.spaceink.shoppingink",
+      "version": "0.2.2",
+      "versionCode": 5,
+      "size": 7056562,
+      "sha256": "8c853b9f865a3b74b090b733eb5789a29ee60f66cc5a898e4a8509b6402868a9",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/shopping-ink-v0.2.2/ShoppingInk-v0.2.2.apk",
+      "notes": "Shopping Ink v0.2.2. Download the .apk on the phone and tap it to install."
+    },
+    "space-bg-ink": {
+      "name": "Space Bg INK",
+      "package": "com.example.rotatingwallpaperservice",
+      "version": "1.3.1",
+      "versionCode": 5,
+      "size": 4988127,
+      "sha256": "6955733a33b72fdfb7b8b9af6bbfd4f77f965b648050cbf5db4302aa4f2b43c3",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/space-bg-ink-v1.3.1/SBGInk-v1.3.1.apk",
+      "notes": "SBG Ink v1.3.1. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Updates by itself: SBG Ink checks the public Space Suite list when you open it and about twice a day, downloads a newer version in the background and offers to install it. Nothing to set up, so anyone you send it to stays up to date too.\n- Settings > Updates shows the version on this phone, Check now, Allow installs, and a switch to turn the checks off.\n- Each download is checked against the list (size and fingerprint) and must be SBG Ink, newer, and signed with the same key before it's kept."
+    },
+    "spotter-ink": {
+      "name": "Spotter INK",
+      "package": "com.spaceink.spotterink",
+      "version": "1.9.1",
+      "versionCode": 18,
+      "size": 11218498,
+      "sha256": "e86ba3da8694e2f7ca03c4cc218f4cc2d68b4054e563f2131784a16f2e7a1a0b",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/spotter-ink-v1.9.1/SpotterINK-v1.9.1.apk",
+      "notes": ""
+    },
+    "test-check": {
+      "name": "Test Check",
+      "package": "com.jay.testcheck",
+      "version": "1.7.6",
+      "versionCode": 14,
+      "size": 425739,
+      "sha256": "ed21c474d7ab1bff5282d0fdf5802ae73b5d6b956ce588f0a4d1296f08471c07",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/test-check-v1.7.6/TestCheck-v1.7.6.apk",
+      "notes": "Test Check v1.7.6 (debug build of 0e8aabd, branch main). Download the .apk on the phone and tap it to install."
+    }
+  }
+}
