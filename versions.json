@@ -104,11 +104,11 @@
     "spotter-ink": {
       "name": "Spotter INK",
       "package": "com.spaceink.spotterink",
-      "version": "1.9.2",
-      "versionCode": 19,
-      "size": 11218498,
-      "sha256": "6fe6a03ac84d4183b1dd0dc1b510e581b38d3adc450f440a73dab94f5e77d715",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/spotter-ink-v1.9.2/SpotterINK-v1.9.2.apk",
+      "version": "1.9.3",
+      "versionCode": 20,
+      "size": 11218670,
+      "sha256": "775a0c6a61b1ac0eee83bdfb05ed5869036281c2f5adb15235c857fe22321819",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/spotter-ink-v1.9.3/SpotterINK-v1.9.3.apk",
       "notes": ""
     },
     "test-check": {
