@@ -4,12 +4,12 @@
     "alarm-ink": {
       "name": "Alarm Ink",
       "package": "com.spaceink.alarmink",
-      "version": "0.2.2",
-      "versionCode": 5,
-      "size": 6959370,
-      "sha256": "fce18d728ac270cffd1258f78f5651b663ad9ba31d81bde18874dac7ebc0256d",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/alarm-ink-v0.2.2/AlarmInk-v0.2.2.apk",
-      "notes": "Alarm Ink v0.2.1. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Updates by itself: Alarm Ink checks the public Space Suite list when you open it and about twice a day, downloads a newer version in the background and offers to install it. Nothing to set up, so anyone you send it to stays up to date too.\n- Settings > Updates shows the version on this phone, Check now, Allow installs, and a switch to turn the checks off.\n- Each download is checked against the list (size and fingerprint) and must be Alarm Ink, newer, and signed with the same key before it's kept."
+      "version": "0.2.3",
+      "versionCode": 6,
+      "size": 6975754,
+      "sha256": "515df1b142f60249fff14a0dc866621e31acd95ba8acad3e19fbb4c6215b0883",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/alarm-ink-v0.2.3/AlarmInk-v0.2.3.apk",
+      "notes": "Alarm Ink v0.2.3. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Repeat: in a set's Dates, tap Repeat to fill in a pattern instead of tapping each day. Pick days of the week (Mon to Wed, Weekdays, Weekends, or any days you tick), or so many days on then so many off. Choose when it starts and for how many weeks, and see how many dates it adds before you add them.\n- The new dates join the ones already picked, and you can still tap any day off in the calendar.\n- Clear month takes off just the dates in the month on screen."
     },
     "amtgard-ink": {
       "name": "Amtgard Ink",
@@ -64,12 +64,12 @@
     "layout-ink": {
       "name": "Layout INK",
       "package": "com.spaceink.layoutink",
-      "version": "1.9.3",
-      "versionCode": 1009003,
-      "size": 64867169,
-      "sha256": "23025d13c91692b90ff5e200c509a1a2d5792318cb25bbee54806b024c498ccf",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/layout-ink-v1.9.3/LayoutINK-v1.9.3.apk",
-      "notes": "Debug build of 67391f6 from feature/time-switching. Download the .apk on the phone and tap it to install."
+      "version": "1.9.4",
+      "versionCode": 1009004,
+      "size": 64897779,
+      "sha256": "bffbc972764d524620b1073279327ce5dff2bec67d73b39ca62b553af6664bf2",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/layout-ink-v1.9.4/LayoutINK-v1.9.4.apk",
+      "notes": "Debug build of 477300b from feature/time-switching. Download the .apk on the phone and tap it to install."
     },
     "secretary-ink": {
       "name": "Secretary Ink",
