@@ -74,12 +74,12 @@
     "secretary-ink": {
       "name": "Secretary Ink",
       "package": "com.spaceink.secretary",
-      "version": "2.1.3",
-      "versionCode": 20103,
-      "size": 18859325,
-      "sha256": "a02985ff80f53334824c013b9865c756c28babc0674231fbde19cda341f550ca",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/secretary-ink-v2.1.3/SecretaryInk-v2.1.3.apk",
-      "notes": "Secretary Ink v2.1.3 (d9c359d17ef808f158b621ce84ca401223352324).\nDownload the APK below and open it on your phone to install. It installs over earlier versions."
+      "version": "2.1.4",
+      "versionCode": 20104,
+      "size": 18908501,
+      "sha256": "fd495ff202fce21976ab9516308a68be09b083aa321d0722bf844a29929eb404",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/secretary-ink-v2.1.4/SecretaryInk-v2.1.4.apk",
+      "notes": "Secretary Ink v2.1.4 (acf8d7f7a17de203c688f73bc7cb66e73d7965ad).\nDownload the APK below and open it on your phone to install. It installs over earlier versions."
     },
     "shopping-ink": {
       "name": "Shopping Ink",
@@ -114,12 +114,12 @@
     "test-check": {
       "name": "Test Check",
       "package": "com.jay.testcheck",
-      "version": "1.7.7",
-      "versionCode": 15,
-      "size": 428859,
-      "sha256": "1a8c52a21779b1d60d4844c8ddad650668aa967690bb88c14c50acf74888b954",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/test-check-v1.7.7/TestCheck-v1.7.7.apk",
-      "notes": "Test Check v1.7.7 (debug build of e612e4c, branch main). Download the .apk on the phone and tap it to install."
+      "version": "1.7.8",
+      "versionCode": 16,
+      "size": 436703,
+      "sha256": "358b1f7f150765759934619793301ac2e7cf6bb46ab913fd9aa033b33ab81715",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/test-check-v1.7.8/TestCheck-v1.7.8.apk",
+      "notes": "Test Check v1.7.8 (debug build of ece2aa2, branch main). Download the .apk on the phone and tap it to install."
     }
   }
 }
