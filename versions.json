@@ -34,12 +34,12 @@
     "chores-ink": {
       "name": "Chores Ink",
       "package": "com.spaceink.choresink",
-      "version": "0.2.5",
-      "versionCode": 8,
-      "size": 15881748,
-      "sha256": "2e204ec28e8fcd4329206196ba69da52fad8412e6ea82f63621e0c40d9f68d86",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/chores-ink-v0.2.5/ChoresInk-v0.2.5.apk",
-      "notes": "Chores Ink v0.2.4.\n\n- Updates need no setup now. Chores Ink checks the public Space Suite list, downloads a newer version in the background and offers to install it, so anyone you send it to stays up to date too.\n- The GitHub token field is gone from Settings > Updates, and any token saved earlier is forgotten.\n- Each download is checked against the list (size and fingerprint) and must be Chores Ink, newer, and signed with the same key before it's kept."
+      "version": "0.2.6",
+      "versionCode": 9,
+      "size": 15898132,
+      "sha256": "385522362f9ae3fd11a54d464d0be4a229e3d579c944d8bd0717bd4efcf6a2af",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/chores-ink-v0.2.6/ChoresInk-v0.2.6.apk",
+      "notes": "Chores Ink v0.2.6.\n\n- Take turns: in Add chore or Edit, switch on Take turns and tap people in turn order. The chore goes to whoever's turn it is.\n- Pick when the turn moves: After each Done (missed or \"Can't\" days keep the turn with the same person, so the order never needs resetting) or Each week (every Monday).\n- Someone on an approved day off is covered by the next person, and keeps their turn for next time.\n- Edit shows who's up now and next, with Skip turn. Changing the order keeps today's person.\n- The Chores list shows the turn order; Today shows \"next: \u2026\" or who you're covering for.\n- Give to\u2026 on a take-turns chore makes it one person's chore again. Removing someone takes them out of the turns."
     },
     "daily-ink": {
       "name": "Daily Ink",
@@ -104,11 +104,11 @@
     "spotter-ink": {
       "name": "Spotter INK",
       "package": "com.spaceink.spotterink",
-      "version": "1.9.3",
-      "versionCode": 20,
-      "size": 11218670,
-      "sha256": "775a0c6a61b1ac0eee83bdfb05ed5869036281c2f5adb15235c857fe22321819",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/spotter-ink-v1.9.3/SpotterINK-v1.9.3.apk",
+      "version": "1.9.4",
+      "versionCode": 21,
+      "size": 11252554,
+      "sha256": "7c44fee8a22a4151f69b83d47372fabb27f6a787beb19bcbd35546ae7d5a11fc",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/spotter-ink-v1.9.4/SpotterINK-v1.9.4.apk",
       "notes": ""
     },
     "test-check": {
