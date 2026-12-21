@@ -24,12 +24,12 @@
     "budget-ink": {
       "name": "Budget Ink",
       "package": "com.spaceink.budgetink",
-      "version": "0.3.2",
-      "versionCode": 6,
-      "size": 51228034,
-      "sha256": "ce37aa1c18024b6830a65e8e454def9ee68341c08356d697fd8156f458e7d618",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/budget-ink-v0.3.2/BudgetInk-v0.3.2.apk",
-      "notes": "Budget Ink v0.3.1. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Updates by itself: Budget Ink checks the public Space Suite list when you open it and about twice a day, downloads a newer version in the background and offers to install it. Nothing to set up, so anyone you send it to stays up to date too.\n- Settings > Updates shows the version on this phone, Check now, Allow installs, and a switch to turn the checks off.\n- Each download is checked against the list (size and fingerprint) and must be Budget Ink, newer, and signed with the same key before it's kept."
+      "version": "0.3.3",
+      "versionCode": 7,
+      "size": 51494498,
+      "sha256": "55e11bee938ecbd28deb835a7c6ede7e6207c085889b0b04e01eedf7d1fd6df8",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/budget-ink-v0.3.3/BudgetInk-v0.3.3.apk",
+      "notes": "Budget Ink v0.3.3. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Bills & subscriptions (Settings, or the new Upcoming bills card on the dashboard): add a bill with its amount, how often and next due date.\n- Mark paid adds the payment to Transactions; Paid elsewhere moves the bill on without adding anything. Both have Undo.\n- Safe to spend now sets aside unpaid bills due this month, out of their category's limit.\n- Looks recurring suggests charges that came back on a steady schedule. Add one, or tap Not a bill.\n- A charge you import that matches a bill counts as paying it."
     },
     "chores-ink": {
       "name": "Chores Ink",
