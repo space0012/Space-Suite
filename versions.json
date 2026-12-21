@@ -44,11 +44,11 @@
     "daily-ink": {
       "name": "Daily Ink",
       "package": "com.spaceink.dailyink",
-      "version": "1.8.2",
-      "versionCode": 15,
-      "size": 10890890,
-      "sha256": "f9e450d9f8abd2670a242736695745eb0fdefae2120c80632e1b1725aa35f510",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/daily-ink-v1.8.2/DailyInk-v1.8.2.apk",
+      "version": "1.8.3",
+      "versionCode": 16,
+      "size": 10907462,
+      "sha256": "b68f41ba23aa8f157764946b459fa07b60a400a6d3dae001e2a5fb8d1fbe5c1d",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/daily-ink-v1.8.3/DailyInk-v1.8.3.apk",
       "notes": ""
     },
     "feedback-ink": {
@@ -84,12 +84,12 @@
     "shopping-ink": {
       "name": "Shopping Ink",
       "package": "com.spaceink.shoppingink",
-      "version": "0.2.3",
-      "versionCode": 6,
-      "size": 7056586,
-      "sha256": "1e7ad31302df9895439ec5e94c599dbd028a2b187067ca473ab6fe793fcb40d0",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/shopping-ink-v0.2.3/ShoppingInk-v0.2.3.apk",
-      "notes": "Shopping Ink v0.2.3. Download the .apk on the phone and tap it to install."
+      "version": "0.2.4",
+      "versionCode": 7,
+      "size": 7950968,
+      "sha256": "2bed982a03f1686eebfa60f1ae1cee9125f055ddf4d1ef0c5a4dcbc022140944",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/shopping-ink-v0.2.4/ShoppingInk-v0.2.4.apk",
+      "notes": "Shopping Ink v0.2.4. Download the .apk on the phone and tap it to install."
     },
     "space-bg-ink": {
       "name": "Space Bg INK",
