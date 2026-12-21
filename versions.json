@@ -14,12 +14,12 @@
     "amtgard-ink": {
       "name": "Amtgard Ink",
       "package": "com.space0012.amtgardink",
-      "version": "1.3.3",
-      "versionCode": 8,
-      "size": 7158791,
-      "sha256": "b4de8c53ff31d073e8ec84ab1e5d37e32213e52589cc5fdeb2680e9fa5530743",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/amtgard-ink-v1.3.3/AmtgardInk-v1.3.3.apk",
-      "notes": "Amtgard Ink v1.3.3. Download the .apk on the phone and tap it to install."
+      "version": "1.3.4",
+      "versionCode": 9,
+      "size": 7191559,
+      "sha256": "6db74c0a5255285186a954b13c7e197e626b534d25e14039a6b025aae3e5075e",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/amtgard-ink-v1.3.4/AmtgardInk-v1.3.4.apk",
+      "notes": "Amtgard Ink v1.3.4. Download the .apk on the phone and tap it to install."
     },
     "budget-ink": {
       "name": "Budget Ink",
