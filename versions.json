@@ -114,12 +114,12 @@
     "test-check": {
       "name": "Test Check",
       "package": "com.jay.testcheck",
-      "version": "1.7.8",
-      "versionCode": 16,
-      "size": 436703,
-      "sha256": "358b1f7f150765759934619793301ac2e7cf6bb46ab913fd9aa033b33ab81715",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/test-check-v1.7.8/TestCheck-v1.7.8.apk",
-      "notes": "Test Check v1.7.8 (debug build of ece2aa2, branch main). Download the .apk on the phone and tap it to install."
+      "version": "1.7.9",
+      "versionCode": 17,
+      "size": 438339,
+      "sha256": "f6a039b28243aad4bd8d2caa65c5eda2fa3a73ccb57c453f4d02e5192871b78a",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/test-check-v1.7.9/TestCheck-v1.7.9.apk",
+      "notes": "Test Check v1.7.9 (debug build of 1ed4682, branch main). Download the .apk on the phone and tap it to install."
     }
   }
 }
