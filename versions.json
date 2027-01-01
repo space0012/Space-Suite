@@ -64,12 +64,12 @@
     "layout-ink": {
       "name": "Layout INK",
       "package": "com.spaceink.layoutink",
-      "version": "1.9.4",
-      "versionCode": 1009004,
-      "size": 64897779,
-      "sha256": "bffbc972764d524620b1073279327ce5dff2bec67d73b39ca62b553af6664bf2",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/layout-ink-v1.9.4/LayoutINK-v1.9.4.apk",
-      "notes": "Debug build of 477300b from feature/time-switching. Download the .apk on the phone and tap it to install."
+      "version": "1.9.6",
+      "versionCode": 1009006,
+      "size": 64902223,
+      "sha256": "7343dbe9d041d57f279a9afcc892b2c55d846954e0b2c57438a5045c75491118",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/layout-ink-v1.9.6/LayoutINK-v1.9.6.apk",
+      "notes": "Debug build of 261b7c2 from feature/time-switching. Download the .apk on the phone and tap it to install."
     },
     "secretary-ink": {
       "name": "Secretary Ink",
