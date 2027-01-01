@@ -74,12 +74,12 @@
     "secretary-ink": {
       "name": "Secretary Ink",
       "package": "com.spaceink.secretary",
-      "version": "2.1.4",
-      "versionCode": 20104,
+      "version": "2.1.5",
+      "versionCode": 20105,
       "size": 18908501,
-      "sha256": "fd495ff202fce21976ab9516308a68be09b083aa321d0722bf844a29929eb404",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/secretary-ink-v2.1.4/SecretaryInk-v2.1.4.apk",
-      "notes": "Secretary Ink v2.1.4 (acf8d7f7a17de203c688f73bc7cb66e73d7965ad).\nDownload the APK below and open it on your phone to install. It installs over earlier versions."
+      "sha256": "3589349ae03def89de56570a84349beb8d41d62072f67b88c5f7b69438859e44",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/secretary-ink-v2.1.5/SecretaryInk-v2.1.5.apk",
+      "notes": "Secretary Ink v2.1.5 (ccaf628196419725a85885e3f8f7358ad1d3169a).\nDownload the APK below and open it on your phone to install. It installs over earlier versions."
     },
     "shopping-ink": {
       "name": "Shopping Ink",
