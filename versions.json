@@ -94,12 +94,12 @@
     "space-bg-ink": {
       "name": "Space Bg INK",
       "package": "com.example.rotatingwallpaperservice",
-      "version": "1.3.3",
-      "versionCode": 7,
-      "size": 4994619,
-      "sha256": "24fc6c19b79905df3068bcec3b65cdcd6c2427320e17b01514822ddf445d07f4",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/space-bg-ink-v1.3.3/SBGInk-v1.3.3.apk",
-      "notes": "SBG Ink v1.3.3. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Effects switch: at the top of every Settings tab. Off gives a still wallpaper: the model and background stop moving and nothing reacts to touch, tilt or sound. Turning it back on brings every setting back as it was. Presets save it too.\n- Audio > Reacts to: pick All, Bass, Mids or Treble, so the wallpaper follows the kick drum, the voice or the hi-hats instead of every sound (from your Nov 23 note that the background audio was too sensitive).\n- Audio > Sensitivity: 1.00 reacts to every sound, as before. Lower it to ignore quiet sounds, so only the louder hits move things.\n- Tracks and videos imported before 1.3.3 are measured again by themselves the first time you pick a band."
+      "version": "1.3.4",
+      "versionCode": 8,
+      "size": 4996363,
+      "sha256": "2b9ff5dceb5dfa206b23a162b816af850555f259016cbc0d7afda860e7d4679b",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/space-bg-ink-v1.3.4/SBGInk-v1.3.4.apk",
+      "notes": "SBG Ink v1.3.4. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Battery: the wallpaper no longer draws nonstop. When nothing is moving (a still model, a still background, Effects off) it stops drawing until you touch or tilt the phone.\n- Battery > Frame rate (on every tab): Smooth (60), Balanced (30, the new default) or Saver (20) frames a second. Spins and coasting keep the same speed at any frame rate.\n- Battery > Slow down in battery saver (on by default): at most 20 frames a second while battery saver is on."
     },
     "spotter-ink": {
       "name": "Spotter INK",
