@@ -44,11 +44,11 @@
     "daily-ink": {
       "name": "Daily Ink",
       "package": "com.spaceink.dailyink",
-      "version": "1.8.3",
-      "versionCode": 16,
-      "size": 10907462,
-      "sha256": "b68f41ba23aa8f157764946b459fa07b60a400a6d3dae001e2a5fb8d1fbe5c1d",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/daily-ink-v1.8.3/DailyInk-v1.8.3.apk",
+      "version": "1.8.4",
+      "versionCode": 17,
+      "size": 10923846,
+      "sha256": "c5f0848a3088e0b9d3a84d22deddb34b3d8c614404dfd7abb81ccea288133421",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/daily-ink-v1.8.4/DailyInk-v1.8.4.apk",
       "notes": ""
     },
     "feedback-ink": {
