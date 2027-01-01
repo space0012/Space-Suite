@@ -4,12 +4,12 @@
     "alarm-ink": {
       "name": "Alarm Ink",
       "package": "com.spaceink.alarmink",
-      "version": "0.2.3",
-      "versionCode": 6,
-      "size": 6975754,
-      "sha256": "515df1b142f60249fff14a0dc866621e31acd95ba8acad3e19fbb4c6215b0883",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/alarm-ink-v0.2.3/AlarmInk-v0.2.3.apk",
-      "notes": "Alarm Ink v0.2.3. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Repeat: in a set's Dates, tap Repeat to fill in a pattern instead of tapping each day. Pick days of the week (Mon to Wed, Weekdays, Weekends, or any days you tick), or so many days on then so many off. Choose when it starts and for how many weeks, and see how many dates it adds before you add them.\n- The new dates join the ones already picked, and you can still tap any day off in the calendar.\n- Clear month takes off just the dates in the month on screen."
+      "version": "0.2.4",
+      "versionCode": 7,
+      "size": 6992294,
+      "sha256": "f39942cd61143448a679fbace35492fd02d6416c691c017c23f0b220052de01a",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/alarm-ink-v0.2.4/AlarmInk-v0.2.4.apk",
+      "notes": "Alarm Ink v0.2.4. Download the .apk on the phone and tap it to install, or update it from Spotter INK's Suite tab.\n\n- Harder to turn off by accident: on the ring page, Snooze is now the big button and Dismiss is smaller, below it. With Snooze off in Settings, Dismiss stays the big one.\n- The alarm keeps ringing if you pull down the notification shade or swipe its notification away. The notification comes back, and only Snooze, Dismiss or I'm up stops it (or the 10-minute limit).\n- Snooze is listed first on the alarm's notification too."
     },
     "amtgard-ink": {
       "name": "Amtgard Ink",
