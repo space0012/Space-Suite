@@ -54,12 +54,12 @@
     "feedback-ink": {
       "name": "Feedback INK",
       "package": "com.spaceink.feedbackink",
-      "version": "1.1.3",
-      "versionCode": 7,
-      "size": 93554,
-      "sha256": "5cd875184bd2c9aea3e5845cd108fee8015dae3231cf03fdd61cbba940a4286b",
-      "url": "https://github.com/space0012/Space-Suite/releases/download/feedback-ink-v1.1.3/FeedbackINK-v1.1.3.apk",
-      "notes": "Feedback INK v1.1.3. Download the .apk on the phone and tap it to install."
+      "version": "1.1.4",
+      "versionCode": 8,
+      "size": 95074,
+      "sha256": "b0f6683da61475a0d0bb6094625ac9f111ff9cdda688d5d1b21dd504e842143f",
+      "url": "https://github.com/space0012/Space-Suite/releases/download/feedback-ink-v1.1.4/FeedbackINK-v1.1.4.apk",
+      "notes": "Feedback INK v1.1.4. Download the .apk on the phone and tap it to install."
     },
     "layout-ink": {
       "name": "Layout INK",
